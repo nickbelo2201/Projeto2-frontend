@@ -1,5 +1,40 @@
 *{
-    margin:0;
-    padding:0;
+    margin:90px 70px;
+    padding: 0;
+    // Largura/altura do elemento, evitando que estoure
+    box-sizing:border-box;
+}
+/*
+margin: 10px - todos os lados
+margin: 10px(cima/baixo) 20px(esquerda/direita) 
+margin: 10px(cima) 20px(direita) 40px(baixo) 20px(esquerda)
+*/
+body{
+    background: transparent;
+    //background-image:linear-gradient(to left, blue, aqua, purple);
 }
 
+#texto1{
+    color: blue;
+    font-size: 40px;
+    fontfamily: arial;
+}
+
+#texto2{
+    //Cor e Fonte
+    color: black;
+    font-size: 30px;
+    fontfamily: arial;
+}
+
+#texto3{
+    //Cor e Fonte
+    color: black;
+    font-size: 20px;
+    fontfamily: arial;
+}
+
+.texto{
+    color:red;
+    font-size: 30px;
+}
